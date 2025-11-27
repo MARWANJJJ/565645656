@@ -1,0 +1,15 @@
+{
+  "buildCommand": "npm install",
+  "installCommand": "npm install",
+  "functions": {
+    "backend.js": {
+      "runtime": "nodejs20.x"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/backend.js"
+    }
+  ]
+}
